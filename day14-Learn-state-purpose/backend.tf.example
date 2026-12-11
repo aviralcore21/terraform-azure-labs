@@ -1,0 +1,20 @@
+# ==============================================================================
+# Production Best Practice: Remote Backend Configuration Example
+# ==============================================================================
+# Instead of storing terraform.tfstate locally on a laptop (where it risks
+# accidental Git commits or corruption), store state in an encrypted Azure
+# Storage Container with automatic Blob Lease locking.
+#
+# Rename/adapt into terraform.tf once your backend Storage Account exists:
+# ==============================================================================
+
+/*
+terraform {
+  backend "azurerm" {
+    resource_group_name  = "rg-tfstate-prod"
+    storage_account_name = "sttfstateprod001"
+    container_name       = "tfstate"
+    key                  = "day14/terraform.tfstate"
+  }
+}
+*/
