@@ -1,0 +1,6 @@
+# Example variable overrides (copy to terraform.tfvars locally)
+resource_group_name = "rg-day16-vnet-demo"
+location            = "East US"
+vnet_name           = "vnet-day16-core"
+address_space       = ["10.16.0.0/16"]
+dns_servers         = [] # Leave empty for Azure-provided DNS, or e.g. ["10.16.0.4", "10.16.0.5"]
