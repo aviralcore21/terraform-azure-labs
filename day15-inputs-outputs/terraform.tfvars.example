@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars (ignored by .gitignore) to customize values:
+project_name = "azlabs"
+environment  = "dev"
+location     = "East US"
+managed_by   = "Terraform"
+
+extra_tags = {
+  CostCenter = "Learning-Lab"
+  Owner      = "DevOps-Learner"
+}
